@@ -1,0 +1,4 @@
+video_path,label
+videos/aaa.mp4,fake
+videos/bbb.mp4,fake
+videos/real-1.mp4,real

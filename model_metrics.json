@@ -1,0 +1,8 @@
+{
+  "notebook_image_test_acc": null,
+  "notebook_video_frame_test_acc": null,
+  "image_rgb_val_acc": null,
+  "audio_spec_val_acc": null,
+  "multimodal_val_acc": null,
+  "note": "Run model_training_and_evaluation.ipynb (export cell) for notebook_* . Run main.py for ETMC fields."
+}
